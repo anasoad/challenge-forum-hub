@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1 id = "topo">:people_hugging: Fórum Hub :people_hugging:</h1>
+  <h1 id = "topo"> Fórum Hub </h1>
 </div>
 
 <p>
