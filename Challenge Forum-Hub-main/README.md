@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="./docs/imgs/ForumHub.png" alt="Capa do Fórum">
 
   <h1 id = "topo">:people_hugging: Fórum Hub :people_hugging:</h1>
 </div>
